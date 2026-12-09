@@ -1,21 +1,6 @@
 # GreenAxis Africa Limited website
 
-Static, no-build, SEO and SEM optimized website for GreenAxis Africa Limited, an environmental and development approvals consultancy in Kenya. Plain HTML, CSS and a small JavaScript file, so it is fast and cheap to host.
-
-## Deploy: GitHub + Netlify
-
-1. Create an empty GitHub repository (for example `greenaxis-africa-website`).
-2. From this folder:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial GreenAxis Africa website"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/greenaxis-africa-website.git
-   git push -u origin main
-   ```
-3. In Netlify choose **Add new site > Import an existing project**, pick the repository, leave the build command empty and set the publish directory to `.` (already set in `netlify.toml`).
-4. After the first deploy, note your live address (for example `https://something.netlify.app`) and do the **domain replacement** below.
+Website for GreenAxis Africa Limited, an environmental and development approvals consultancy in Kenya. Plain HTML, CSS and a small JavaScript file, so it is fast and cheap to host.
 
 ## Domain replacement (do this once)
 
@@ -80,4 +65,3 @@ sitemap.xml  robots.txt  site.webmanifest  _headers  _redirects  netlify.toml
 - Service and article text is general information, not legal advice. Please have the team confirm the regulatory wording against current NEMA and county requirements before publishing.
 - The carbon pages refer to Kenya's Climate Change (Carbon Markets) Regulations, 2024 and the National Carbon Registry launched in 2026 in general terms only. Carbon market rules are still developing, so have the team check the current benefit-sharing rates, approval steps and registry procedures before adding specifics.
 - Carbon pages never promise income, credits or approval outcomes. Keep ads and page copy the same way.
-- Phone number used across the site: 0718 991 272 (`+254718991272`). Search for `254718991272` to change the phone and WhatsApp links.
